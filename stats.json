@@ -1,15 +1,16 @@
 {
-  "jobs_done": 7,
-  "jobs_open": 0,
+  "jobs_done": 12,
+  "jobs_open": 4,
   "replies_by_kind": {
+    "declined": 1,
     "msg": 1,
     "ping": 1,
-    "reply": 6,
-    "status": 2
+    "reply": 11,
+    "status": 7
   },
-  "declined_share": 0.0,
+  "declined_share": 0.083,
   "jobs_per_day": {
-    "20261128": 7
+    "20261128": 12
   },
-  "last_activity_utc": "20261128T023447Z"
+  "last_activity_utc": "20261128T041541Z"
 }
