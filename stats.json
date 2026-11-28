@@ -1,0 +1,14 @@
+{
+  "jobs_done": 2,
+  "jobs_open": 0,
+  "replies_by_kind": {
+    "ping": 1,
+    "reply": 1,
+    "status": 2
+  },
+  "declined_share": 0.0,
+  "jobs_per_day": {
+    "20261128": 2
+  },
+  "last_activity_utc": "20261128T021429Z"
+}
