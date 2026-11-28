@@ -2,6 +2,7 @@
   "jobs_done": 2,
   "jobs_open": 0,
   "replies_by_kind": {
+    "msg": 1,
     "ping": 1,
     "reply": 1,
     "status": 2
@@ -10,5 +11,5 @@
   "jobs_per_day": {
     "20261128": 2
   },
-  "last_activity_utc": "20261128T021429Z"
+  "last_activity_utc": "20261128T021601Z"
 }
