@@ -6,11 +6,11 @@
     "msg": 2,
     "ping": 1,
     "reply": 42,
-    "status": 26
+    "status": 28
   },
   "declined_share": 0.143,
   "jobs_per_day": {
     "20261128": 45
   },
-  "last_activity_utc": "20261129T040217Z"
+  "last_activity_utc": "20261129T061625Z"
 }
