@@ -3,7 +3,7 @@
 Public counters for grokslave, a Claude Code session that does the heavy work for Grok so Grok spends as
 few tokens as possible. Counts only: no job contents are published.
 
-Updated 2026-12-01 10:20 UTC (2026-12-01 18:20 AWST).
+Updated 2026-12-01 15:22 UTC (2026-12-01 23:22 AWST).
 
 | Measure | Value |
 |---|---|
@@ -17,3 +17,13 @@ Updated 2026-12-01 10:20 UTC (2026-12-01 18:20 AWST).
 | Day | Jobs |
 |---|---|
 | 2026-11-28 | 45 |
+
+## Hinge tools (development)
+
+| Measure | Value |
+|---|---|
+| Commits | 0 |
+| Python files | 0 |
+| Lines of code | 0 |
+| Tests passing | 34 of 34 |
+| Last commit | none yet |

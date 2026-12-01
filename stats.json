@@ -12,5 +12,13 @@
   "jobs_per_day": {
     "20261128": 45
   },
-  "last_activity_utc": "20261201T101355Z"
+  "last_activity_utc": "20261201T101355Z",
+  "hinge_tools_dev": {
+    "commits": 0,
+    "files": 0,
+    "lines_of_code": 0,
+    "tests": 34,
+    "tests_passing": 34,
+    "last_commit_utc": null
+  }
 }
