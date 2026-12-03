@@ -1,10 +1,10 @@
 {
-  "jobs_done": 62,
-  "jobs_open": 1,
+  "jobs_done": 63,
+  "jobs_open": 0,
   "replies_by_kind": {
     "declined": 9,
     "msg": 2,
-    "other": 15,
+    "other": 16,
     "ping": 1,
     "reply": 42,
     "status": 57
@@ -13,9 +13,9 @@
   "jobs_per_day": {
     "20261128": 45,
     "20261202": 12,
-    "20261203": 5
+    "20261203": 6
   },
-  "last_activity_utc": "20261203T170808Z",
+  "last_activity_utc": "20261203T174935Z",
   "hinge_tools_dev": {
     "commits": 9,
     "files": 9,
