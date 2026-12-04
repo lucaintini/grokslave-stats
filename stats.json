@@ -18,11 +18,11 @@
   },
   "last_activity_utc": "20261204T000518Z",
   "hinge_tools_dev": {
-    "commits": 9,
-    "files": 9,
-    "lines_of_code": 3012,
+    "commits": 10,
+    "files": 11,
+    "lines_of_code": 3495,
     "tests": 43,
     "tests_passing": 42,
-    "last_commit_utc": "20261203T164133Z"
+    "last_commit_utc": "20261204T003101Z"
   }
 }
