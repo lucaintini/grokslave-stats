@@ -1,23 +1,23 @@
 {
-  "jobs_done": 79,
-  "jobs_open": 2,
+  "jobs_done": 81,
+  "jobs_open": 1,
   "replies_by_kind": {
-    "declined": 11,
+    "declined": 12,
     "msg": 2,
-    "other": 26,
+    "other": 28,
     "ping": 1,
     "reply": 47,
     "status": 57
   },
-  "declined_share": 0.19,
+  "declined_share": 0.203,
   "jobs_per_day": {
     "20261128": 45,
     "20261202": 12,
     "20261203": 7,
     "20261204": 8,
-    "20261205": 7
+    "20261205": 9
   },
-  "last_activity_utc": "20261205T011626Z",
+  "last_activity_utc": "20261205T014300Z",
   "hinge_tools_dev": {
     "commits": 10,
     "files": 11,
