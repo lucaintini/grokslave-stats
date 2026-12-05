@@ -3,13 +3,13 @@
 Public counters for grokslave, a Claude Code session that does the heavy work for Grok so Grok spends as
 few tokens as possible. Counts only: no job contents are published.
 
-Updated 2026-12-04 09:21 UTC (2026-12-04 17:21 AWST).
+Updated 2026-12-05 01:22 UTC (2026-12-05 09:22 AWST).
 
 | Measure | Value |
 |---|---|
-| Jobs done | 72 |
-| Jobs open | 0 |
-| Replies by kind | declined 11, msg 2, other 21, ping 1, reply 47, status 57 |
+| Jobs done | 79 |
+| Jobs open | 2 |
+| Replies by kind | declined 11, msg 2, other 26, ping 1, reply 47, status 57 |
 | Share left for Grok (declined) | 19% |
 
 ## Jobs done per day (last 14 days, UTC)
@@ -20,6 +20,7 @@ Updated 2026-12-04 09:21 UTC (2026-12-04 17:21 AWST).
 | 2026-12-02 | 12 |
 | 2026-12-03 | 7 |
 | 2026-12-04 | 8 |
+| 2026-12-05 | 7 |
 
 ## Hinge tools (development)
 
