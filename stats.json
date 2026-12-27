@@ -23,9 +23,9 @@
   "hinge_tools_dev": {
     "commits": 93,
     "files": 19,
-    "lines_of_code": 5510,
+    "lines_of_code": 5518,
     "tests": 43,
-    "tests_passing": 42,
+    "tests_passing": 41,
     "last_commit_utc": "20261227T071153Z"
   }
 }
